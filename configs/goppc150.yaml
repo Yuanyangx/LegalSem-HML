@@ -1,0 +1,38 @@
+# LegalSem-HML Configuration for GoPPC-150 (Table 1 & Section 4.2.2)
+dataset_name: goppc150
+num_labels: 96
+level_counts: [11, 31, 54]
+split_counts: [90, 20, 40]
+
+backbone_name: nlpaueb/legal-bert-base-uncased
+hidden_dim: 768
+num_encoder_layers: 12
+dropout: 0.1
+
+max_clause_len: 256
+tau_seg: 0.72
+num_rgcn_layers: 2
+num_relations: 5
+spacy_model: en_core_web_trf
+
+gamma_tax: 0.65
+delta_0: 0.15
+coding_tree_height: 3
+
+lambda_loc: 0.50
+lambda_adv: 0.10
+lambda_path: 0.10
+asl_gamma_pos: 1.0
+asl_gamma_neg: 3.0
+asl_margin: 0.05
+
+lr_backbone: 2.0e-5
+lr_modules: 1.0e-4
+lr_discriminator: 5.0e-5
+weight_decay: 1.0e-2
+batch_size: 32
+warmup_ratio: 0.10
+max_epochs: 20
+patience: 5
+threshold: 0.50
+seed: 42
