@@ -2,7 +2,9 @@ cff-version: 1.2.0
 message: "If you use LegalSem-HML in your research, please cite it as below."
 title: "LegalSem-HML: Legal Semantic and Structural-Entropy Learning for Privacy Clause Identification"
 version: "1.0.0"
+doi: 10.5281/zenodo.25711966
 date-released: "2026-12-28"
+repository-code: "https://github.com/Yuanyangx/LegalSem-HML"
 license: MIT
 authors:
   - family-names: Xing

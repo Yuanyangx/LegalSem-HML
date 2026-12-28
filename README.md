@@ -1,5 +1,8 @@
 # LegalSem-HML: Legal Semantic and Structural-Entropy Learning for Privacy Clause Identification
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25711966.svg)](https://doi.org/10.5281/zenodo.25711966)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Official PyTorch implementation of **LegalSem-HML**:
 
 > **LegalSem-HML: Legal Semantic and Structural-Entropy Learning for Privacy Clause Identification**  
