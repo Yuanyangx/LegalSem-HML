@@ -78,7 +78,7 @@ python evaluate.py --checkpoint outputs/demo/legalsem_hml_deploy.pt --demo \
 
 ## Public Benchmark Datasets
 
-All three benchmark corpora used in the paper are publicly available from their original authors:
+All three benchmark corpora used in our experiments are publicly available from their original authors:
 
 | Benchmark | Policies (Tr/Va/Te) | Segments | Nodes ($L$) | Levels (L1/L2/L3) | Official Source |
 | :--- | :---: | :---: | :---: | :---: | :--- |

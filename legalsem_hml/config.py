@@ -1,4 +1,4 @@
-"""Configuration schema for LegalSem-HML matching Section 4.2.2 of the paper."""
+"""Configuration schema and default hyperparameters for LegalSem-HML (Section 4.2.2)."""
 
 from __future__ import annotations
 

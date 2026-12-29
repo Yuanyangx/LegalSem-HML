@@ -113,7 +113,7 @@ class LSKGPipeline:
 
     Uses spaCy dependency parsing (nsubj, dobj, prep, pobj) when available and
     falls back cleanly to a deterministic legal lexicon + pattern annotator so
-    reproduction works even without downloading external spaCy transformer weights.
+    the pipeline runs cleanly even without downloading external spaCy transformer weights.
     """
 
     def __init__(

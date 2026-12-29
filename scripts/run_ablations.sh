@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reproduce Full LegalSem-HML and Table 4 Ablation Variants (1)-(9)
+# Run Full LegalSem-HML and Table 4 Ablation Variants (1)-(9)
 set -euo pipefail
 
 DATASET="${1:-goppc150}"
